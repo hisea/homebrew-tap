@@ -1,6 +1,6 @@
 cask "font-locus-mono-cn" do
-  version "0.1.1"
-  sha256 "2b69943e84d0a08efc8f5ec7aaa9675f8c8a79529adf2ae8950fb9caaab2c9b0"
+  version "0.1.2"
+  sha256 "381dcc82982f411c9f13bccf593365ca774f92cc836d45174246e5f3428a8e54"
 
   url "https://github.com/hisea/locus-fonts/releases/download/v#{version}/LocusMonoCN-#{version}.zip"
   name "Locus Mono CN"
