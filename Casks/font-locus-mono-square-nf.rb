@@ -1,6 +1,6 @@
 cask "font-locus-mono-square-nf" do
-  version "0.1.3"
-  sha256 "6e540dcd8dfd43a0aa7799e3f463c261c729727b41346a784d68b9b3345716d8"
+  version "0.1.4"
+  sha256 "83540321e23a80a22263c3cb1b5bd592c0cf6c582c45a5286945e76056719256"
 
   url "https://github.com/hisea/locus-fonts/releases/download/v#{version}/LocusMonoSquareNF-#{version}.zip"
   name "Locus Mono Square NF"
