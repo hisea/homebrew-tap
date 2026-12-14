@@ -12,6 +12,16 @@ brew install hisea/tap/anylut
 
 Apple Silicon, macOS 14 or later. The formula downloads a signed and notarized prebuilt binary from the [anylut-cli releases](https://github.com/hisea/anylut-cli/releases).
 
+## Comonad
+
+[Comonad](https://comonad.app) is a reading-first code browser for the age of AI coding agents.
+
+```bash
+brew install --cask hisea/tap/comonad
+```
+
+macOS 14 or later, Apple Silicon and Intel. The cask installs the signed and notarized app from the [Comonad releases](https://github.com/hisea/comonad/releases).
+
 ## Locus Mono
 
 [Locus Mono](https://hisea.me/locus-mono/) is a monospace font for reading code and agent output. One cask per package:
