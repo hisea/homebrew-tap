@@ -1,6 +1,6 @@
 cask "comonad" do
-  version "0.1.1"
-  sha256 "0c5df7b2a73472ea184d0d2a6939a28aa3f7b9d0d16b2df829db7c2d288815c4"
+  version "0.1.2"
+  sha256 "95c8088b194b37cb7738d04545fdb309a104b14f7f582dd6024dba32d62735e4"
 
   url "https://github.com/hisea/comonad/releases/download/v#{version}/Comonad-#{version}.dmg"
   name "Comonad"
